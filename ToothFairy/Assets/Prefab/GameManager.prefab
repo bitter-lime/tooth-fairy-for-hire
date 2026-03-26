@@ -1,0 +1,97 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6758174116189744098
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5634945643748844538}
+  - component: {fileID: 2544045389726292477}
+  - component: {fileID: 5131007737812315253}
+  m_Layer: 0
+  m_Name: GameManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5634945643748844538
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6758174116189744098}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2544045389726292477
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6758174116189744098}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 58d8fce3fe16a4374b7ec06d4575ae36, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BoardManager
+  columns: 8
+  rows: 8
+  wallCount:
+    minimum: 5
+    maximum: 9
+  foodCount:
+    minimum: 1
+    maximum: 5
+  exit: {fileID: 4743411207924910886, guid: daf7c91d90c9b4062b8e2e7befa7f886, type: 3}
+  floorTiles:
+  - {fileID: 4516521427959726992, guid: b3319bad97a5a441582efcff997c3847, type: 3}
+  - {fileID: 973056999617182682, guid: c11269db131e64d489eb03b234bb737c, type: 3}
+  - {fileID: 1749879567430372978, guid: 028ceef91d66843c89cb77c0e4bf3954, type: 3}
+  - {fileID: 1887469248195028250, guid: bc9b930b1e4af488db12241b4e77313d, type: 3}
+  - {fileID: 3165874919691199919, guid: 708cb1fa235504d0ebe81f2bb9f29af8, type: 3}
+  - {fileID: 7733398908363462041, guid: f8a9aa18d69a846b381b277c74a2f8f0, type: 3}
+  - {fileID: 4084504171207846803, guid: 0e5ccd70bcc8540649aa224d9f472be2, type: 3}
+  - {fileID: 5761985814472260452, guid: 96af8aa9eb9214b949d391ced908b939, type: 3}
+  wallTiles:
+  - {fileID: 8554573406250019714, guid: a5dd59db4df0b48cd842dff51c406b04, type: 3}
+  - {fileID: 420265570397850474, guid: 96b6d21a927864da482c03d05a1893e0, type: 3}
+  - {fileID: 4244907729207894498, guid: 77ba74c36df884458bbc9ddaa5bf0529, type: 3}
+  - {fileID: 2419058731267891386, guid: d97f713e7f2e24d9ab018f5c7bb8da87, type: 3}
+  - {fileID: 4134877375554420694, guid: 2ba72826270274c65b05e925214af95c, type: 3}
+  - {fileID: 3971644978414899361, guid: 4b59e6cda22084dd4a252af42e697922, type: 3}
+  - {fileID: 3001261483711155061, guid: 13c9d8ab0b5034be2a37df2cd83d39a5, type: 3}
+  - {fileID: 2406305393977940435, guid: 2dbc36a4f8c4743549be1cca4899d07e, type: 3}
+  foodTiles:
+  - {fileID: 3601306874681690613, guid: 0f9055b97fe6540d2a23a90106ff4d40, type: 3}
+  - {fileID: 3382632405528395558, guid: d69a64352f4d84833a4392740cbbaf8a, type: 3}
+  enemyTiles:
+  - {fileID: 2921958456698796549, guid: 6d843727b1f6a49068f202bb4bd2bc17, type: 3}
+  - {fileID: 7132520924102182392, guid: 781886b4ad14c42e9a3130cc44058287, type: 3}
+  outerWallTiles:
+  - {fileID: 6079403071953207284, guid: fc7b60c07769a4aecaec82d0e98144ee, type: 3}
+  - {fileID: 6433633014807637155, guid: ff33771f823cf478f89c27731c2b3f22, type: 3}
+  - {fileID: 4432125366895020512, guid: 0f974bb75b05543a5bebf5ba594ab156, type: 3}
+--- !u!114 &5131007737812315253
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6758174116189744098}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fbdbceed4242a4467b1c7e1931a66050, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameManager
+  boardScript: {fileID: 0}
